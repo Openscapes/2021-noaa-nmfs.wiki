@@ -14,8 +14,9 @@ Welcome to the 2021-noaa-nmfs wiki! On these pages, we'll keep useful notes, lin
 ## Repo documentation
 
 * pkgdown examples
-* [GitHub wiki examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/5-Documentation#github-wiki)
-* [Readme examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/5-Documentation#readme)
+* [GitHub wiki examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#github-wiki)
+* [Readme examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#readme)
+* Sphinx examples
 
 ## Boilerplate
 
