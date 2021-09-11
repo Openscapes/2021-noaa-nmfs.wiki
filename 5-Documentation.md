@@ -2,6 +2,8 @@
 
 ## GitHub wiki
 
+* [EPA API tool](https://github.com/USEPA/USEEIO_API), [EPA useeior package](https://github.com/USEPA/useeior/wiki). These EPA repos use the wiki for the user documentation.
+
 ## **pkgdown**
 
 ## **bookdown**
