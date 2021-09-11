@@ -8,7 +8,7 @@ Welcome to the 2021-noaa-nmfs wiki! On these pages, we'll keep useful notes, lin
 ## Project organization
 
 * Issues
-* [Project boards](https://github.com/Openscapes/2021-noaa-nmfs/wiki/GitHub-Project-Boards)
+* [Project boards](https://github.com/Openscapes/2021-noaa-nmfs/wiki/2-Project-Boards)
 * Teams
 
 ## Repo documentation
