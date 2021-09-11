@@ -20,4 +20,5 @@ Another common way to include documentation is a folder with the documentation (
 
 * [EPA CMAQ repo](https://github.com/USEPA/CMAQ) has a folder called `DOCS` in the repo which holds documentation in markdown format, `.md`. The Readme points to those files and because they are markdown, you see them as formatted (not raw) text.
 * [USGS shakemap](http://usgs.github.io/shakemap/) created a webpage which is kept in the `docs` folder. GitHub Pages then points to that folder.
+* [Sphinx](http://sphinx-doc.org/) documentation is used by Python users and is a bit like **bookdown** in appearance. Here is an example from [USGS geobipy](https://usgs.github.io/geobipy/).
 
