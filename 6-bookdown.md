@@ -1,1 +1,0 @@
-Examples of documentation created using **bookdown**
