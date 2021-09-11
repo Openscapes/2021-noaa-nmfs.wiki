@@ -3,7 +3,9 @@ Government agencies use some kind of public domain license, but which one used v
 ## Licenses
 
 * EPA seems to use CC0-1.0 License, e.g. [useeior](https://github.com/USEPA/useeior)
+* CISA also seems to use CC0-1.0 License, e.g. [Sparrow](https://github.com/cisagov/Sparrow#license)
 
 ## Disclaimers
 
 * The repos on the EPA organization use a few different (albeit similar) disclaimers. [Generic](https://github.com/USEPA/CMAQ#epa-disclaimer),  [GitHub specific](https://github.com/USEPA/useeior#disclaimer).
+* [CISA repos](https://github.com/cisagov/Sparrow#legal-disclaimer) have a bit of an ad hoc disclaimer.
