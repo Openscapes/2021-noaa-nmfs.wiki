@@ -11,7 +11,7 @@ Welcome to the 2021-noaa-nmfs wiki! On these pages, we'll keep useful notes, lin
 * [Project boards](https://github.com/Openscapes/2021-noaa-nmfs/wiki/GitHub-Project-Boards)
 * Teams
 
-## User documentation
+## Repo documentation
 
 * pkgdown examples
 * [GitHub wiki examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/GitHub-wikis)
