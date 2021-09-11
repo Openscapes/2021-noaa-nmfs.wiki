@@ -1,3 +1,23 @@
 Welcome to the 2021-noaa-nmfs wiki! On these pages, we'll keep useful notes, links and examples.
 
+## Web presence
+
+* Organizations
+* Landing pages using GitHub Pages
+
+## Project organization
+
+* Issues
+* Project boards
+* Teams
+
+## User documentation
+
+* pkgdown examples
+* [GitHub wiki examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/GitHub-wikis)
+
+## Boilerplate
+
+* Licenses, disclaimers, and such
+
 
