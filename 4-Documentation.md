@@ -6,6 +6,7 @@
 * [CISA Sparrow repo](https://github.com/cisagov/Sparrow)
 * [USGS PEST++](https://github.com/usgs/pestpp)
 * Here is a Python example from USGS [geomag-algorithms](https://github.com/usgs/geomag-algorithms) and [groundmotion-processing](https://github.com/usgs/groundmotion-processing)
+* [NPS acoustics])https://github.com/nationalparkservice/acoustic_discovery) example with lots of images.
 
 ## GitHub wiki
 
