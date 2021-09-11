@@ -9,7 +9,8 @@
 
 ## GitHub wiki
 
-* [EPA API tool](https://github.com/USEPA/USEEIO_API), [EPA useeior package](https://github.com/USEPA/useeior/wiki). These EPA repos use the wiki for the user documentation.
+* [EPA API tool](https://github.com/USEPA/USEEIO_API), [EPA useeior package](https://github.com/USEPA/useeior/wiki). 
+* [College scorecard](https://github.com/RTICWDT/college-scorecard/wiki)
 
 ## **pkgdown**
 
