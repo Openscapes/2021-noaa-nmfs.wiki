@@ -1,7 +1,11 @@
-Here are some examples of GitHub organizations across NOAA and other US Federal Agencies.
+GitHub has been used by government agencies and staff for many years; some agencies more (GSA) and other are more newcomers. But recently there has been a bigger shift to using GitHub, not just for code and project tracking but also as an application or website delivery platform. How agencies, organizations, teams and individuals organize their GitHub projects is evolving. Currently (Sept 2021) the following is roughly how things are organized in NOAA.
+
 
 * Fisheries Integrated Toolbox [GitHub](https://github.com/nmfs-fish-tools)
 * [NOAA](https://github.com/NOAAGov) This org just has links to other [NOAA-affiliated](https://github.com/NOAAGov/NOAA-Affiliated-Projects) GitHub orgs.
+
+Here are examples of GitHub organizations across other federal agencies.
+
 * [US Geological Survey](https://github.com/usgs) has a major GitHub precense
 * [NASA](https://github.com/nasa) does too
 * [U.S. General Services Administration](https://github.com/GSA) has close to 900 repos on its org.
