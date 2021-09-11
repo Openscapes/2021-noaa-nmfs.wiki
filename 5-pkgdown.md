@@ -1,1 +1,0 @@
-Examples of landing pages created for R packages using **pkgdown**
