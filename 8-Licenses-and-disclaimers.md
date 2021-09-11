@@ -4,6 +4,7 @@ Government agencies use some kind of public domain license, but which one used v
 
 * EPA seems to use CC0-1.0 License, e.g. [useeior](https://github.com/USEPA/useeior)
 * CISA also seems to use CC0-1.0 License, e.g. [Sparrow](https://github.com/cisagov/Sparrow#license)
+* Dept of Labor also uses CC0-1.0 License + additional info, e.g. [ableist language app](https://github.com/USDepartmentofLabor/ableist-language-detector/blob/main/LICENSE.md)
 
 ## Disclaimers
 
