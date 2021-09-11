@@ -7,6 +7,7 @@ Government agencies use some kind of public domain license, but which one used v
 * CISA also seems to use CC0-1.0 License, e.g. [Sparrow](https://github.com/cisagov/Sparrow#license)
 * Dept of Labor also uses CC0-1.0 License + additional info, e.g. [ableist language app](https://github.com/USDepartmentofLabor/ableist-language-detector/blob/main/LICENSE.md)
 * NASA uses [Apache 2.0](https://github.com/nasa/astrobee/blob/master/LICENSE) mostly
+* GSA uses [CC0-1.0 License](https://github.com/18F/fedramp-data#public-domain)
 
 ## Disclaimers
 
