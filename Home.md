@@ -2,7 +2,7 @@ Welcome to the 2021-noaa-nmfs wiki! On these pages, we'll keep useful notes, lin
 
 ## Web presence
 
-* [Organizations](https://github.com/Openscapes/2021-noaa-nmfs/wiki/GitHub-and-OpenScience-in-gov)
+* [Organizations](https://github.com/Openscapes/2021-noaa-nmfs/wiki/1-GitHub-and-OpenScience-in-gov)
 * Landing pages using GitHub Pages
 
 ## Project organization
