@@ -5,6 +5,7 @@
 * [EPA CMAQ repo](https://github.com/USEPA/CMAQ) Links to documentation, DOIs, past releases, installation instructions for EPA's [CMAQ](https://www.epa.gov/cmaq) modeling system.
 * [CISA Sparrow repo](https://github.com/cisagov/Sparrow)
 * [USGS PEST++](https://github.com/usgs/pestpp)
+* Here is a Python example from a USGS [repo](https://github.com/usgs/geomag-algorithms)
 
 ## GitHub wiki
 
