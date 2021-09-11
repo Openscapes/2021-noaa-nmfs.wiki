@@ -1,4 +1,4 @@
-There are a few registered agencies that can register DOIs with DOI.org. The big one for science is [DataCite](https://datacite.org) and you can see the [organizations and institutions](https://datacite.org/members.html) that are members of DataCite. NOAA is a member so if there were a software release program, one could get a DOI through that. That is how some USGS software is released and DOI generated. But you can also get DOIs in other ways.
+There are a few registered agencies that can register DOIs with DOI.org. The big one for science is [DataCite](https://datacite.org) and you can see the [organizations and institutions](https://datacite.org/members.html) that are members of DataCite. NOAA is a member so if there were a software release program, one could get a DOI through that. That is how some USGS software is released and DOI generated. But [Zenodo](https://zenodo.org/) is probably most common for GitHub products and has GitHub integration now so that archiving and DOI generation can be automated when you create a release on GitHub.
 
 ## Examples
 
