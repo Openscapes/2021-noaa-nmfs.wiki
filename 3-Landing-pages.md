@@ -1,6 +1,6 @@
 ## Readme.md
 
-A plain `Readme.md` file in your repo ([Readme](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#readme)) is the most common landing page. You can just have user scroll down to the bottom of the repo page to see this (most common approach).
+A plain `Readme.md` file in your repo ([Readme](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#readme)) is the most common landing page. You can just have user scroll down to the bottom of the repo page to see this (most common approach). You can make Readme files pretty snazzy. Examples [here](https://project-awesome.org/matiassingers/awesome-readme), 
 
 But there are other ways that you can create landing pages that are more customized and complex using GitHub Pages. In this case, the landing page URL will be `<username or orgname>.github.io` for the org or user and `<username or orgname>.github.io\<reponame>` for an individual repo.
 
@@ -18,7 +18,7 @@ One of the options in RStudio is to make a website from a collection of Rmarkdow
 
 ## Jekyll/Hugo sites
 
-These Hugo Academic sites are really common in academia. Here is an [example](https://alexanderlabwhoi.github.io/) from someone random at Woods Hole. Here's an older clunkier version using [SinglePaged](https://github.com/t413/SinglePaged): [nwfsc-timeseries](https://nwfsc-timeseries.github.io/). Getting these set up on GitHub can take awhile. Dead simple if you have done it a bunch, but not intuitive in my experience.
+These Hugo Academic sites are really common in academia. Here is an [example](https://alexanderlabwhoi.github.io/) from someone random at Woods Hole. Here's an older clunkier version using [SinglePaged](https://github.com/t413/SinglePaged): [nwfsc-timeseries](https://nwfsc-timeseries.github.io/). Getting these set up on GitHub can take awhile. Dead simple if you have done it a bunch, but not intuitive in my experience. After playing with Jekyll sites for awhile, I gravitate back to a more simple landing pages based on markdown and Rmarkdown files (latter if I need code).
 
 *Note* There seems to be a movement towards creating federal agency websites using GitHub-Jekyll integration. You might want to look at the GSA repo for the [Section508.gov](https://github.com/GSA/Section508.gov) website and the [Federalist](https://federalist.18f.gov/) platform which uses GitHub repos as the content for government websites. It's an effort in government to reduce some of the workload for development of 508 compliant websites. More info [here](https://github.com/18F/federalist).
 
