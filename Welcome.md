@@ -1,4 +1,4 @@
-# Welcome to the 2021-noaa-nmfs wiki!</font>
+This wiki gives some links to information regarding GitHub and Openscapes resources.
 
 ## Web presence
 
