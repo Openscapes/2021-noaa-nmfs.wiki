@@ -1,4 +1,4 @@
-This wiki gives some links to information regarding GitHub and Openscapes resources.
+This wiki gives links to examples of the GitHub information that we'll be covering. Reference the Openscapes material for links to tutorials and presentations. This wiki is specifically to direct you to examples within NOAA or other federal agencies to help you think about how to use the Openscapes information for your team.
 
 ## Web presence
 
