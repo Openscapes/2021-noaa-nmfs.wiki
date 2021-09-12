@@ -3,7 +3,7 @@ This wiki gives links to examples of the GitHub information that we'll be coveri
 ## Web presence
 
 * [Organizations](https://github.com/Openscapes/2021-noaa-nmfs/wiki/1-GitHub-and-OpenScience-in-gov)
-* Landing pages using GitHub Pages
+* [Landing pages](https://github.com/Openscapes/2021-noaa-nmfs/wiki/3-Landing-pages)
 
 ## Project organization
 
