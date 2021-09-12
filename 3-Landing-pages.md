@@ -20,6 +20,6 @@ One of the options in RStudio is to make a website from a collection of Rmarkdow
 
 These Hugo Academic sites are really common in academia. Here is an [example](https://alexanderlabwhoi.github.io/) from someone random at Woods Hole. Here's an older clunkier version using [SinglePaged](https://github.com/t413/SinglePaged): [nwfsc-timeseries](https://nwfsc-timeseries.github.io/). Getting these set up on GitHub can take awhile. Dead simple if you have done it a bunch, but not intuitive in my experience.
 
-*Note* There seems to be a movement towards creating federal agency websites using GitHub-Jekyll integration. You might want to look at the GSA repo for the Section508.gov website and the [Federalist](https://federalist.18f.gov/) platform which uses GitHub repos as the content for government websites. It's an effort in government to reduce some of the workload for development of 508 compliant websites. More info [here](https://github.com/18F/federalist).
+*Note* There seems to be a movement towards creating federal agency websites using GitHub-Jekyll integration. You might want to look at the GSA repo for the [Section508.gov](https://github.com/GSA/Section508.gov) website and the [Federalist](https://federalist.18f.gov/) platform which uses GitHub repos as the content for government websites. It's an effort in government to reduce some of the workload for development of 508 compliant websites. More info [here](https://github.com/18F/federalist).
 
 
