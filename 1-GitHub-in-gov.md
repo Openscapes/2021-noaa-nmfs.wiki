@@ -30,11 +30,21 @@ GitHub has been used by government agencies and staff for many years; some agenc
 ## GitHub in NOAA & NMFS
 
 
-Be aware that this structure is rapidly evolving. Currently NOAA doesn't have a single organization site for official
-* Fisheries Integrated Toolbox [GitHub](https://github.com/nmfs-fish-tools)
-* [NOAA](https://github.com/NOAAGov) This org just has links to other [NOAA-affiliated](https://github.com/NOAAGov/NOAA-Affiliated-Projects) GitHub orgs.
+Be aware that this structure is rapidly evolving. Currently NOAA doesn't have a single organization site for official products. [NOAA](https://github.com/NOAAGov) is a branded GH org that has links to other [NOAA-affiliated](https://github.com/NOAAGov/NOAA-Affiliated-Projects) GitHub orgs. The list of NMFS-affiliated GH orgs is not even remotely complete.
 
-Here are examples of GitHub organizations across other federal agencies.
+* [NOAA Fisheries Integrated Toolbox](https://noaa-fisheries-integrated-toolbox.github.io/) is a cross-center group that has been working for a number of years to provide a branded GH organization for NMFS public GH products **and** [resources, training and tools](https://noaa-fisheries-integrated-toolbox.github.io/resources/) for creating products. The resources are in the left nav bar on that page, so scroll down.
+
+* [Fish and Fisheries Tools](https://nmfs-fish-tools.github.io/) is an example of a branded set of GH hosted NMFS tools. The [GitHub org](https://github.com/nmfs-fish-tools) with a [resource folder](https://github.com/nmfs-fish-tools/Resources) for common elements and organization.
+
+* Within NWFSC, branded GH orgs have the name `nwfsc-xyz`. [CB](https://github.com/nwfsc-cb), [CB Math Biology](https://github.com/nwfsc-math-bio), [CB Math Bio time series](https://github.com/nwfsc-timeseries), [CB OA Lab](https://github.com/NWFSC-OA-lab), [FRAM](https://github.com/nwfsc-fram), [FRAM Assessment](https://github.com/nwfsc-assess)
+* NEFSC: [EDAB](https://github.com/NOAA-EDAB)
+* PIFSC: [PIFSC](https://github.com/PIFSC-NMFS-NOAA)
+* AFSC: [AFSC assessments](https://github.com/afsc-assessments), [NMML](https://github.com/NMML)
+* SEFSC: [SEFSC](https://github.com/SEFSC)
+* SWFSC: Major open source code and data producer (many CRAN packages, e.g.). Can't find any GH organizations but many individual GH accounts.
+
+  
+## GitHub in other agencies
 
 * [US Geological Survey](https://github.com/usgs) has a major GitHub presence.
 * [NASA](https://github.com/nasa) does too
