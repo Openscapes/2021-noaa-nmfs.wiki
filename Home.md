@@ -13,7 +13,7 @@ This wiki gives links to examples of the GitHub information that we'll be coveri
 
 ## Documentation
 
-* pkgdown examples
+* [pkgdown examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#pkgdown)
 * [GitHub wiki examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#github-wiki)
 * [Readme examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#readme)
 * [Sphinx examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#other)
