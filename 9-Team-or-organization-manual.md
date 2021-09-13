@@ -7,7 +7,7 @@ USGS has well-developed material on best practices for software development with
 * They started with this  [repo](https://github.com/usgs/best-practices)
 * And now have a much more developed [webpage](https://www.usgs.gov/products/software/software-management)
 
-Lab manuals are becoming more common for teams as a resource for the team and to help on-boarding and off-boarding. Here is an example of a lab manual written (in **bookdown** using Rmarkdown files) for one of the early Openscapes cohorts [Fay Lab Manual](https://thefaylab.github.io/lab-manual/). Note, here's the [repository](https://github.com/thefaylab/lab-manual). 
+Lab manuals are becoming more common for teams as a resource for the team and to help on-boarding and off-boarding. Here is an example of a lab manual written (in **bookdown** using Rmarkdown files) for one of the early Openscapes cohorts [Fay Lab Manual](https://thefaylab.github.io/lab-manual/). Here's the [repository](https://github.com/thefaylab/lab-manual). 
 
 
 
