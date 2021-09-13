@@ -16,6 +16,8 @@ Another easy way to make a landing page is from a Rmarkdown file named `index.Rm
 
 One of the options in RStudio is to make a website from a collection of Rmarkdown files. This is an easy way to develop a more complex webpage. Here is an example from my R Workflow course [RWorkflow 2021](https://github.com/RVerse-Tutorials/RWorkflow-NWFSC-2021). Link to the repo is in the upper left. Here's another example from one of our speakers: [R Workshop For Social Scientists](https://emilymarkowitz-noaa.github.io/RWorkshopForSocialScientists/index.html). Building this is just a click of a button in RStudio. You can build whatever website you wanted and put that in the `docs` folder by the way. Building from Rmarkdown files just means that all you focus on is the the content.
 
+You can make a quite slick webpage by using themes such as provided by the [postcards](https://cran.r-project.org/web/packages/postcards/index.html) R package. The [NASA Openscapes page](https://nasa-openscapes.github.io/) is an example. The repository for this webpage is [here](https://github.com/NASA-Openscapes/NASA-Openscapes.github.io).
+
 ## Jekyll/Hugo sites
 
 These Hugo Academic sites are really common in academia. Here is an [example](https://alexanderlabwhoi.github.io/) from someone random at Woods Hole. Here's an older clunkier version using [SinglePaged](https://github.com/t413/SinglePaged): [nwfsc-timeseries](https://nwfsc-timeseries.github.io/). Getting these set up on GitHub can take awhile. Dead simple if you have done it a bunch, but not intuitive in my experience. After playing with Jekyll sites for awhile, I gravitate back to a more simple landing pages based on markdown and Rmarkdown files (latter if I need code).
