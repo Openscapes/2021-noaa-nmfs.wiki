@@ -41,7 +41,7 @@ Be aware that this structure is rapidly evolving. Currently NOAA doesn't have a 
 * PIFSC: [PIFSC](https://github.com/PIFSC-NMFS-NOAA)
 * AFSC: [AFSC assessments](https://github.com/afsc-assessments), [NMML](https://github.com/NMML)
 * SEFSC: [SEFSC](https://github.com/SEFSC)
-* SWFSC: Major open source code and data producer (many CRAN packages, e.g.). Can't find any GH organizations but many individual GH accounts.
+* SWFSC: Major open source code and data producer (many CRAN packages, e.g.). But I can't find any GH organizations. I did find many individual GH accounts.
 
   
 ## GitHub in other agencies
