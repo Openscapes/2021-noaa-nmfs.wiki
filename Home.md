@@ -18,8 +18,9 @@ This wiki gives links to examples of the GitHub information that we'll be coveri
 * [Readme examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#readme)
 * [Sphinx examples](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#other)
 
-## Boilerplate
+## Other Stuff
 
-* Licenses, disclaimers, and such
+* Licenses, disclaimers
+* DOIs
 
 
