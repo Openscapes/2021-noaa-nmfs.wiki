@@ -15,7 +15,11 @@
 
 ## **pkgdown**
 
+If you are preparing an R package, then the [**pkgdown**](https://pkgdown.r-lib.org/) R package is the way that people make websites directly from their R package documentation. The Fisheries Integrated Toolbox has a NMFS branded **pkgdown** template that you can use. It'll add all the NOAA Fisheries branding and colors.  [pkgdown Template](https://github.com/nmfs-fish-tools/pkgdownTemplate). There are many examples of **pkgdown** sites on GitHub. The key file to change is `pkgdown/_pkgdown.yml` and I find it easiest to poke around GitHub and find version of that file to copy and modify.
+
 ## **bookdown**
+
+[**bookdown**](https://bookdown.org/) is also very popular for making documentation and RStudio makes it easy to build books. Here is an example of [one of my bookdown books](https://nwfsc-timeseries.github.io/atsa-labs/). Here is a **bookdown** lab manual written by one of the first Openscapes cohort teams as their team project: [Fay Lab Manual](https://thefaylab.github.io/lab-manual/). A **bookdown** book is just a collection of Rmarkdown files. You write those and **bookdown** makes it into the online book, which you can put on GitHub Pages.
 
 ## Other
 
