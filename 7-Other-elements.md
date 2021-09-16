@@ -18,6 +18,8 @@ There are two main licenses used for products by federal agencies (or their empl
 
 ## Disclaimers
 
+Besides the license, code from federal agencies should also have a disclaimer that the code is 'as is' and the user assumes responsibility for its use. 
+
 * The Fisheries Integrated Toolbox has a [Disclaimer](https://github.com/nmfs-fish-tools/Resources/blob/master/Disclaimer.md) for US Government products in its [Resources](https://github.com/nmfs-fish-tools/Resources) repo.
 * The repos on the EPA organization use a few different (albeit similar) disclaimers. [Generic](https://github.com/USEPA/CMAQ#epa-disclaimer),  [GitHub specific](https://github.com/USEPA/useeior#disclaimer).
 * [CISA repos](https://github.com/cisagov/Sparrow#legal-disclaimer) have a bit of an ad hoc disclaimer.
