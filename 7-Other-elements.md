@@ -30,10 +30,18 @@ Read about why it is important to have code of conduct for your GH organization 
 
 ## Contributing to the repo
 
-Here are the typical ways that is done.
+Here are the typical ways that repo owners convey how people can contribute.
 
 * Supply contact information (critical)
-* Add a link to the GitHub repo issues page. This is the most common. 
+* Add a link to the GitHub repo issues page. **This is the most common approach**. 
 * Add a `CONTRIBUTING` document to repo. The Fisheries Integrated Toolbox has a [Contributing](https://github.com/nmfs-fish-tools/Resources/blob/master/CONTRIBUTING.md) document in its [Resources](https://github.com/nmfs-fish-tools/Resources) repo.  How to use? You put this in your repo. Here's an example from the [Toolbox](https://github.com/nmfs-fish-tools/SSMSE) and put a link in your websites. Some groups pin this info in their issues list.
 
    *Note* I personally do not have detailed info like the Fisheries Integrated Toolbox does on how to use GitHub issues on my big CRAN R package [MARSS](https://cran.r-project.org/package=MARSS) or any others. I have found that the questions that people post are super helpful to me and to other users, so I don't want to discourage people from posting questions and I want my responses there on the issue thread. I just add an appropriate label, like `question` (and `bug` or `enhancement`) and then close the issue once the question is resolved.
+
+## Citation
+
+If your work is something people cite, like a report or a software package, add a `CITATION.md` file or add citation information to the `Readme.md` file. You can create a [DOI](https://github.com/Openscapes/2021-noaa-nmfs/wiki/8-DOIs) for software. Not all repositories are things that someone would cite however so this is not something one always adds.
+
+## Derivation work and use
+
+In some cases, you might want to add a statement about "fair use" and "fair attribution" to your repo. That really depends on what the repo is about. I tend to add this when I am sharing teaching material and I want to be clear that it is fine to copy the repo material and re-work it for other uses.
