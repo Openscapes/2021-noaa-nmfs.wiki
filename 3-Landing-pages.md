@@ -6,7 +6,7 @@ But there are other ways that you can create landing pages that are more customi
 
 ## GitHub Pages from Readme with a theme
 
-If you turn on GitHub Pages, you can specify that it create a landing page from `Readme.md`. This is how [https://openscapes.github.io/2021-noaa-nmfs/](https://openscapes.github.io/2021-noaa-nmfs/) works. You can add a theme. [MARSS](https://nwfsc-timeseries.github.io/MARSS/) looks really different but it is just a simple `Readme.md` with one of GitHub standard themes applied in GitHub Pages.
+If you turn on GitHub Pages (click Settings in your repo and scroll down), you can specify that it create a landing page from `Readme.md`. This is how [https://openscapes.github.io/2021-noaa-nmfs/](https://openscapes.github.io/2021-noaa-nmfs/) works. You can add a theme. [MARSS](https://nwfsc-timeseries.github.io/MARSS/) looks really different but it is just a simple `Readme.md` with one of GitHub standard themes applied in GitHub Pages.
 
 ## GitHub Pages from one Rmd file
 
