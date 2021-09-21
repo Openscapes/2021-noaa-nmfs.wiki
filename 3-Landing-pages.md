@@ -1,3 +1,23 @@
+# For you or an organization
+
+## Readme.md 
+
+You can have a `Readme` pinned at the top of your GitHub page, e.g. `github.com/<your-org>` or `github.com/<your-username>`.
+
+* Your personal GitHub account: 1. Create a repo called <your-username> (so I would create one called `eeholmes`). 2. In that put `Readme.md`
+* Your organization GitHub account: 1. Create a repo called `.github` (note the "."). 2. Create a folder in that called `profile`. 3. In that put `Readme.md`.
+
+## GitHub Pages
+
+You can create customized webpage also.  It will have the form `username.github.io`. Example from my accounts: https://eeholmes.github.io/ and
+https://nwfsc-math-bio.github.io/
+
+1. Create a repo called <your-username> or if an organization, <your-orgname>. So for me, the repo would be called `eeholmes`
+2. In that put the website files. See below for examples of how to do that or take a look at others' repos. Just look for the <username> repo. So if you see, `joeblow.github.io`, you know that there is a `joeblow` repo in `http://github.com/joeblow` and that repo will have the website code.
+3. Go to GitHub Pages in the Settings tab (scroll way down), and then tell it to look for the website files at the main level or in the `docs` folder (wherever you put the files).
+
+# For a repository
+
 ## Readme.md
 
 A plain `Readme.md` file in your repo ([Readme](https://github.com/Openscapes/2021-noaa-nmfs/wiki/4-Documentation#readme)) is the most common landing page. You can just have user scroll down to the bottom of the repo page to see this (most common approach). You can make Readme files pretty snazzy. Examples [here](https://project-awesome.org/matiassingers/awesome-readme) and [here](https://github.com/abhisheknaiidu/awesome-github-profile-readme).
