@@ -12,5 +12,12 @@ Boards are less widely used. Note that a board can be individual, organization o
 * [USGS groundmotion](https://github.com/usgs/groundmotion-processing/projects/3) project board. This one seems to be manual rather than automated but has heavy use of labels on the issues for organization.
 * [NOAA-EDAB](https://github.com/NOAA-EDAB/seaside/projects/2) project boards to plan regular workflow meetings at NEFSC
 
+## Gallery
 
+Examples of Project Boards for different purposes
+
+### Openscapes
+
+Organization-level project board with issues from public and private repos. Used for mostly non-coding to do's, with some coding to do's as well.
+![screenshot of a project board with issues from public and private repos](https://raw.githubusercontent.com/Openscapes/2021-noaa-nmfs/main/images/openscapes-proj-board.png)
 
