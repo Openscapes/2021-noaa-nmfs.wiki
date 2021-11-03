@@ -46,7 +46,7 @@ Be aware that this structure is rapidly evolving. Currently NOAA doesn't have a 
   
 ## GitHub in other agencies
 
-* [US Geological Survey](https://github.com/usgs) has a major GitHub presence.
+* US Geological Survey has a major GitHub presence. [USGS](https://github.com/usgs) [USGS-R](https://github.com/USGS-R)
 * [NASA](https://github.com/nasa) does too
 * [U.S. General Services Administration](https://github.com/GSA) has close to 900 repos on its org.
 * [Cybersecurity and Infrastructure Security Agency](https://github.com/cisagov)
