@@ -10,7 +10,7 @@ Boards are less widely used. Note that a board can be individual, organization o
   * This shows one of their semi-automated Kanban boards. They have some cards that are manually added with checklists or notes and others that are being added automatically when they are posted as issues to certain repositories. [Example 1](https://github.com/orgs/cisagov/projects/1)
 * [Eli Holmes/NWFSC](https://github.com/eeholmes) project boards for repo and larger project management. Click "issues" in the organization table
 * [USGS groundmotion](https://github.com/usgs/groundmotion-processing/projects/3) project board. This one seems to be manual rather than automated but has heavy use of labels on the issues for organization.
-* [NOAA-EDAB](https://github.com/NOAA-EDAB/seaside/projects/2)
+* [NOAA-EDAB](https://github.com/NOAA-EDAB/seaside/projects/2) project boards to plan regular workflow meetings at NEFSC
 
 
 
