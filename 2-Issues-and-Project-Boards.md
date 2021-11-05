@@ -23,6 +23,19 @@ Repository-level project board to plan regular meetings about code/data workflow
 
 ### NOAA NWFSC Ocean Acidification Lab
 
+View of NOAA NWFSC Ocean Acidification GitHub Organization
+
+Team Overview, including the Exoskeleton Teams
+
+![NOAA NWFSC Ocean Acidification GitHub Teams Overview ](https://raw.githubusercontent.com/Openscapes/2021-noaa-nmfs/main/images/nwfsc-ao-proj-board1.png)
+
+Project Board View of the Exoskeleton project
+
+![NOAA NWFSC Ocean Acidification GitHub Project Board View of the Exoskeleton project](https://raw.githubusercontent.com/Openscapes/2021-noaa-nmfs/main/images/nwfsc-ao-proj-board2.png)
+
+Project Board Table View of the Exoskeleton project (GitHub Projects(beta))
+
+![NOAA NWFSC Ocean Acidification GitHub Project Board Table View](https://raw.githubusercontent.com/Openscapes/2021-noaa-nmfs/main/images/nwfsc-ao-proj-board3.png)
 
 
 ### Openscapes
